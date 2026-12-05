@@ -214,6 +214,12 @@ Next, open Active Directory Users and Computers, search for "Bob," right-click o
 </p>
 
 Once we log into Desktop01 as Bob, we will see that both the Personal and HR drives are mapped.
+ 
+ 28. <p align="center">
+   <img src="media-lab7/28.png" height="80%" width="80%" alt="Disk Sanitization Steps 1"/>
+   <br />
+   <br />
+</p>
 
 Congratulations we have successfully configured on how to implement Security Groups, Map Drives, Personal Drives and Map Letter.
 [Next Lab 8 : Windows 10 Remote Access: Remote Desktop, Remote Registry]()
